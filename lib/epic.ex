@@ -28,7 +28,6 @@ defmodule Bonfire.Epics.Epic do
 
   require Untangle
   use Arrows
-  require Act
   import Bonfire.Common.Extend
   alias Bonfire.Common.Utils
   alias Bonfire.Common.Enums
